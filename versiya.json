@@ -1,1 +1,6 @@
-{"versiya": 2, "ad": "2.0", "metn": "• Haqqında bölməsinə aktivasiya barədə ətraflı məlumat əlavə edildi\n• 14 günlük sınaq kodu istəmək mümkündür\n• Aktivləşdirmək üçün Haqqında bölməsində düymə var", "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v2/TopoqrafDostu-2.apk.apk"}
+{
+ "versiya": 3,
+ "ad": "3.0",
+ "metn": "• Qat kartı və geri qaytarma\n• Pəncərə rejimi sürətləndirildi, pəncərədə işləmək olur\n• DWG otuzdurma\n• 4 dil\n• Aktivasiyada ödəniş çeki göndərmək\n• Sürüşdürmədə boş hissə problemi aradan qaldırıldı\n• Sınaq müddəti 3 gündür\n• Yeniliklər videosu",
+ "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v3/TopoqrafDostu-3.apk"
+}
