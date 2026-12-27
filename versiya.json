@@ -1,6 +1,6 @@
 {
-  "versiya": 4,
-  "ad": "3.1",
-  "metn": "• Xəritədəki 📝 işarəsinə toxunub qeydi açmaq və silmək olur",
-  "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v3.1/TopoqrafDostu-3.1.apk"
+ "versiya": 5,
+ "ad": "3.2",
+ "metn": "• Ölçmə faylları TXT, CSV, GSI, XML və Excel formatında da açılır\n• Çəkilən obyektə toxunanda ölçüləri görünür və rəqəmlə dəyişmək olur\n• Layihə obyektlərinin ölçüləri görünür",
+ "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v3.2/TopoqrafDostu-3.2.apk"
 }
