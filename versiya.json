@@ -1,6 +1,6 @@
 {
- "versiya": 6,
- "ad": "3.3",
- "metn": "• Çəkimdə qoyulan nöqtələri seçmək asanlaşdı\n• Nöqtələr siyahısı: nömrələmək və koordinatları TXT kimi çıxarmaq",
- "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v3.3/TopoqrafDostu-3.3.apk"
+ "versiya": 8,
+ "ad": "3.5",
+ "metn": "• Peyk xəritəsi və KMZ/KML faylları\n• Həcm, horizontallar, kəsik və ərazi planı\n• Nivelir jurnalı, svay cədvəli, günün işi\n• Nöqtələri kodla birləşdirmək, DXF ixracı\n• Bura apar, GPS, foto hesabatı, səslə qeyd\n• Günəş rejimi, yeni Ev səhifəsi və kömək",
+ "link": "https://github.com/salahov666/topoqraf-dostu/releases/download/v3.5/TopoqrafDostu-3.5.apk"
 }
